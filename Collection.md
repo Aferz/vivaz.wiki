@@ -1,6 +1,6 @@
-To handle your query results stupidly easy, Vivaz offers an outstanding Collection object. (Based on the awesome Laravel Collection Class)
+To handle your query records stupidly easy, Vivaz offers an outstanding Collection object. (Based on the awesome **Laravel** Collection Class)
 
-**Note**: All methos listed below support dot notation.
+**Note**: All methods listed below support dot notation.
 
 Example data:
 
