@@ -1,4 +1,4 @@
-Select your data has never been so easy
+Select fields to display has never been so easy:
 
 ```javascript
 var data = [ 
