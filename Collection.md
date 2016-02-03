@@ -137,6 +137,7 @@ Return the max date in given field of the collection. ( Works with native Date o
 var result = collection.max( 'birthdate' );
 
 // 1972-01-29
+```
 
 ### .pluck()
 ### .pop()
