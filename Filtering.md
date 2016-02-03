@@ -60,7 +60,7 @@ var result = Vivaz( data ).where( 'name', 'Isaac' ).get();
 * **'>='**: Bigger or equal than.
 * **'<>'**: Not equal to. Alias of '!='.
 
-##### Alias methods
+##### Similar methods
 * **.whereNot()**: The opposite of .where().
 * **.orWhere()**: Adds the where clause to the query builder with an 'OR' boolean.
 * **.orWhereNot()**: The opposite of .orWhere().
@@ -99,7 +99,7 @@ var result = Vivaz( data ).whereDate( 'birthdate', '1643-01-04' ).get();
 * **'>='**: Bigger or equal than.
 * **'<>'**: Not equal to. Alias of '!='.
 
-##### Alias methods
+##### Similar methods
 * **.whereNotDate()**: The opposite of .whereDate().
 * **.orWhereDate()**: Adds the whereDate clause to the query builder with an 'OR' boolean.
 * **.orWhereNotDate()**: The opposite of .orWhereDate().
@@ -136,7 +136,7 @@ var result = Vivaz( data ).whereCount( 'study_fields', 1 ).get();
 * **'>='**: Bigger or equal than.
 * **'<>'**: Not equal to. Alias of '!='.
 
-##### Alias methods
+##### Similar methods
 * **.whereNotCount()**: The opposite of .whereCount().
 * **.orWhereCount()**: Adds the whereCount clause to the query builder with an 'OR' boolean.
 * **.orWhereNotCount()**: The opposite of .orWhereCount().
@@ -159,7 +159,7 @@ var result = Vivaz( data ).whereBetween( 'swag', 90, 100 ).get();
 
 **Note**: Under the hood, this clause it's treated as **'>='** and **'<='**.
 
-##### Alias methods
+##### Similar methods
 * **.whereNotBetween()**: The opposite of .whereBetween().
 * **.orWhereBetween()**: Adds the whereBetween clause to the query builder with an 'OR' boolean.
 * **.orWhereNotBetween()**: The opposite of .orWhereBetween().
@@ -178,7 +178,7 @@ var result = Vivaz( data ).whereIn( 'study_fields', [ 'Gravity', 'Quantum Mechan
 // [ { id: 1, name: 'Isaac', ... }, { id: 3, name: 'Erwin', ... } ]
 ```
 
-##### Alias methods
+##### Similar methods
 * **.whereNotIn()**: The opposite of .whereIn().
 * **.orWhereIn()**: Adds the whereIn clause to the query builder with an 'OR' boolean.
 * **.orWhereNotIn()**: The opposite of .orWhereIn().
@@ -197,7 +197,7 @@ var result = Vivaz( data ).whereLike( 'name', /ael/ ).get();
 // [ { id: 2, name: 'Michael', ... } ]
 ```
 
-##### Alias methods
+##### Similar methods
 * **.whereNotLike()**: The opposite of .whereLike().
 * **.orWhereLike()**: Adds the whereLike clause to the query builder with an 'OR' boolean.
 * **.orWhereNotLike()**: The opposite of .orWhereLike().
@@ -215,7 +215,7 @@ var result = Vivaz( data ).whereNull( 'hasPet' ).get();
 // [ { id: 3, name: 'Erwin', ... } ]
 ```
 
-##### Alias methods
+##### Similar methods
 * **.whereNotNull()**: The opposite of .whereNull().
 * **.orWhereNull()**: Adds the whereNull clause to the query builder with an 'OR' boolean.
 * **.orWhereNotNull()**: The opposite of .orWhereNull().
@@ -233,7 +233,7 @@ var result = Vivaz( data ).whereUndefined( 'hasPet' ).get();
 // [ { id: 1, name: 'Isaac', ... } ]
 ```
 
-##### Alias methods
+##### Similar methods
 * **.whereNotUndefined()**: The opposite of .whereUndefined().
 * **.orWhereUndefined()**: Adds the whereUndefined clause to the query builder with an 'OR' boolean.
 * **.orWhereNotUndefined()**: The opposite of .orWhereUndefined().
@@ -251,7 +251,7 @@ var result = Vivaz( data ).whereTrue( 'hasPet' ).get();
 // [ { id: 2, name: 'Michael', ... } ]
 ```
 
-##### Alias methods
+##### Similar methods
 * **.whereNotTrue()**: The opposite of .whereTrue().
 * **.orWhereTrue()**: Adds the whereTrue clause to the query builder with an 'OR' boolean.
 * **.orWhereNotTrue()**: The opposite of .orWhereTrue().
@@ -269,7 +269,7 @@ var result = Vivaz( data ).whereFalse( 'hasPet' ).get();
 // []
 ```
 
-##### Alias methods
+##### Similar methods
 * **.whereNotFalse()**: The opposite of .whereFalse().
 * **.orWhereFalse()**: Adds the whereFalse clause to the query builder with an 'OR' boolean.
 * **.orWhereNotFalse()**: The opposite of .orWhereFalse().
