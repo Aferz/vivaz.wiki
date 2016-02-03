@@ -40,7 +40,7 @@ var result = Vivaz( data ).orderBy( 'name', 'desc' );
 // [ { id: 2, name: 'Michael', ... }, { id: 1, name: 'Isaac', ... }, { id: 3, name: 'Erwin', ... } ]
 ```
 
-##### Alias methods
+##### Similar methods
 * **.orderByDesc()**: Orders data in descendant order.
 
 
@@ -57,5 +57,5 @@ var result = Vivaz( data ).orderByDate( 'birthdate' );
 // [ { id: 1, name: 'Isaac', ... }, { id: 2, name: 'Michael', ... }, { id: 3, name: 'Erwin', ... } ]
 ```
 
-##### Alias methods
+##### Similar methods
 * **.orderByDateDesc()**: Orders data in descendant order.
