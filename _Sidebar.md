@@ -16,6 +16,6 @@
    * [OrderByDate](https://github.com/Aferz/vivaz.js/wiki/Ordering#orderbydate)
 5. [Grouping](https://github.com/Aferz/vivaz.js/wiki/Grouping)
 6. [Selecting](https://github.com/Aferz/vivaz.js/wiki/Selecting)
-7. [Fetching Data](https://github.com/Aferz/vivaz.js/wiki/FetchingData)
+7. [Fetching Data](https://github.com/Aferz/vivaz.js/wiki/Fetching-data)
 8. [Paginator](https://github.com/Aferz/vivaz.js/wiki/Paginator)
 9. [Collection](https://github.com/Aferz/vivaz.js/wiki/Collection)
