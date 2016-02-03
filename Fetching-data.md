@@ -78,12 +78,12 @@ var result = Vivaz( data ).paginate( 2 );
 It returns filtered data in a Collection object. See [Collection](Collection) documentation.
 
 ```javascript
-var result = Vivaz( data ).paginate( 2 );
+var result = Vivaz( data ).collect( 2 );
 
 // Collection object
 ```
 
-**Note**: for obvious reasons, you can't paginate a grouped result.
+**Note**: for obvious reasons, you can't collect a grouped result.
     
 ### .toModel()
 It returns filtered data and injects it into your preferred model. It creates a new instance for every record and return an array of models.
