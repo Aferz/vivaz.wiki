@@ -111,6 +111,7 @@ Return the max date in given field of the collection. ( Works with native Date o
 var result = collection.max( 'birthdate' );
 
 // 1991-08-29
+```
 
 ### .min()
 Return the min number in given field of the collection.
