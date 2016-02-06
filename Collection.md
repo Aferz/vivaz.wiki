@@ -126,7 +126,7 @@ Return the min date in given field of the collection. ( Works with native Date o
 ```javascript
 var result = collection.min( 'birthdate' );
 
-// 1991-08-29
+// 1972-01-29
 ```
 
 ### .pluck()
