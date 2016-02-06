@@ -3,7 +3,7 @@ Of course, installation can't be annoying ( this is the purpose of this library 
 
 ### Bower
 ```
-bower install ...
+bower install vivaz.js
 ```
 
 ### Npm
