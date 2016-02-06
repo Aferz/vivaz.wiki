@@ -8,7 +8,7 @@ bower install ...
 
 ### Npm
 ```
-npm install ...
+npm install vivaz.js --save
 ```
 
 ### Manually
