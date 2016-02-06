@@ -140,9 +140,9 @@ var result = collection.pluck( 'name' );
 ### .pop()
 Remove and return the last element of the collection
 ```javascript
-var result = collection.pluck( 'name' );
+var result = collection.pop();
 
-// { id: 1, name: 'Alex', ... }
+// { id: 3, name: 'Celia', ... }
 
 collection.all()
 
@@ -175,9 +175,9 @@ var result = collection.search( 'id', '1', true );
 ### .shift()
 Remove and return the first element of the collection
 ```javascript
-var result = collection.pluck( 'name' );
+var result = collection.shift();
 
-// { id: 3, name: 'Celia', ... }
+// { id: 1, name: 'Alex', ... }
 
 collection.all()
 
