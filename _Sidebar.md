@@ -1,5 +1,5 @@
 1. [Installation](https://github.com/Aferz/vivaz.js/wiki/Installation)
-2. [Dot notation](https://github.com/Aferz/vivaz.js/wiki/DotNotation)
+2. [Dot notation](https://github.com/Aferz/vivaz.js/wiki/Dot-Notation)
 3. [Filtering](https://github.com/Aferz/vivaz.js/wiki/Filtering)
    * [Where](https://github.com/Aferz/vivaz.js/wiki/Filtering#where)
    * [WhereDate](https://github.com/Aferz/vivaz.js/wiki/Filtering#wheredate)
